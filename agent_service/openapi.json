@@ -1,0 +1,87 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "OpenAI Video Remix Agent",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/transcribe/text": {
+      "post": {
+        "summary": "Transcribe to text",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {}
+            }
+          }
+        }
+      }
+    },
+    "/transcribe/srt": {
+      "post": {
+        "summary": "Transcribe to SRT",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {}
+            }
+          }
+        }
+      }
+    },
+    "/to_srt": {
+      "post": {
+        "summary": "Format transcript into SRT",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {}
+            }
+          }
+        }
+      }
+    },
+    "/highlights_csv": {
+      "post": {
+        "summary": "Generate highlights CSV",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {}
+            }
+          }
+        }
+      }
+    },
+    "/bilingual_srt": {
+      "post": {
+        "summary": "EN SRT -> bilingual SRT",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {}
+            }
+          }
+        }
+      }
+    },
+    "/wechat_elements": {
+      "post": {
+        "summary": "WeChat upload elements",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {}
+            }
+          }
+        }
+      }
+    }
+  }
+}
