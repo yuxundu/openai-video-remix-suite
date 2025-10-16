@@ -7,11 +7,13 @@ st.set_page_config(page_title="All-OpenAI Video Remix", page_icon="🎬", layout
 st.title("🎬 全 OpenAI：视频二创工具")
 
 api_key = os.getenv("OPENAI_API_KEY", "")
+base_url = os.getenv("OPENAI_BASE_URL", "https://api.openai.com/v1")
 if not api_key:
     st.warning("未检测到 OPENAI_API_KEY", icon="⚠️")
-with st.expander("Set OpenAI API Key", expanded=(not api_key)):
+with st.expander("Set OpenAI Configuration", expanded=(not api_key)):
     api_key = st.text_input("OPENAI_API_KEY", type="password", value=api_key)
-client = OpenAI(api_key=api_key) if api_key else None
+    base_url = st.text_input("OPENAI_BASE_URL", value=base_url)
+client = OpenAI(api_key=api_key, base_url=base_url) if api_key else None
 
 if "video_path" not in st.session_state:
     st.session_state.video_path = None

@@ -10,7 +10,10 @@ from openai import OpenAI
 load_dotenv()
 
 app = FastAPI(title="OpenAI Video Remix Agent")
-client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+client = OpenAI(
+    api_key=os.getenv("OPENAI_API_KEY"),
+    base_url=os.getenv("OPENAI_BASE_URL")
+)
 
 class TextIn(BaseModel):
     text: str
