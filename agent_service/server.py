@@ -1,9 +1,13 @@
 
 import os
+from dotenv import load_dotenv
 from fastapi import FastAPI, UploadFile, File
 from fastapi.responses import PlainTextResponse
 from pydantic import BaseModel
 from openai import OpenAI
+
+# Load environment variables
+load_dotenv()
 
 app = FastAPI(title="OpenAI Video Remix Agent")
 client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
